@@ -1,0 +1,7 @@
+# Ignore everything in this folder by default…
+*
+
+# …except the deployed marketing site and git housekeeping files.
+!index.html
+!.gitignore
+!README.md
