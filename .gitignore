@@ -3,5 +3,7 @@
 
 # …except the deployed marketing site and git housekeeping files.
 !index.html
+!robots.txt
+!sitemap.xml
 !.gitignore
 !README.md
